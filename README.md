@@ -4,6 +4,8 @@ An analysis of the complete census of public OpenTitan hardware and verification
 
 **Decision this analysis enables:** where a verification team should focus debug capacity, and whether a triage score based on snapshot labels plus filing text is reliable enough to prioritize the bug queue.
 
+[View Visual Case Study in Notion](https://eduardosafe.notion.site/Pre-Silicon-SoC-Verification-Hardware-Bug-Triage-Analytics-OpenTitan-443713db3510816e82a4c48ced7ce318) · [Full EdoAnalytics Portfolio](https://eduardosafe.notion.site/Portfolio-Eduardo-Santos-Flores-43a713db3510814eb1dae7df923ae284)
+
 ---
 
 ## Headline KPIs
@@ -178,4 +180,4 @@ OpenTitan open-source silicon Root of Trust, lowRISC/opentitan, https://github.c
 
 ---
 
-**Eduardo Santos Flores** · EdoAnalytics · [LinkedIn](https://www.linkedin.com/in/biengineer)
+**Eduardo Santos Flores** · EdoAnalytics · [LinkedIn](https://www.linkedin.com/in/biengineer) · [Notion Portfolio](https://eduardosafe.notion.site/Portfolio-Eduardo-Santos-Flores-43a713db3510814eb1dae7df923ae284)
