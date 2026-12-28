@@ -1,0 +1,11 @@
+# Core analysis (analyze_verification.py, make_charts.py and presilicon_verification_analytics.ipynb)
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+
+# Presentation build
+python-pptx
+jupyter
+ipython
