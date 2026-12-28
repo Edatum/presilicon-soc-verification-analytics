@@ -1,0 +1,761 @@
+{
+  "total_issues": 628,
+  "closed_issues": 596,
+  "open_issues": 32,
+  "not_planned_closed": 7,
+  "date_min": "2019-03-22",
+  "date_max": "2026-12-22",
+  "overall_res": {
+    "median": 9.96,
+    "p75": 73.72,
+    "p90": 320.25,
+    "mean": 102.69,
+    "slow_30d_count": 200,
+    "slow_30d_rate_pct": 33.56
+  },
+  "component_stats": [
+    {
+      "component": "RTL",
+      "total_all": 252,
+      "closed_n": 248,
+      "open_n": 4,
+      "median_days": 8.22,
+      "p75_days": 31.05,
+      "p90_days": 186.33,
+      "mean_days": 60.92,
+      "slow_30d_pct": 25.4
+    },
+    {
+      "component": "Unlabeled",
+      "total_all": 110,
+      "closed_n": 97,
+      "open_n": 13,
+      "median_days": 5.9,
+      "p75_days": 37.85,
+      "p90_days": 217.19,
+      "mean_days": 63.74,
+      "slow_30d_pct": 27.8
+    },
+    {
+      "component": "DV",
+      "total_all": 95,
+      "closed_n": 92,
+      "open_n": 3,
+      "median_days": 15.64,
+      "p75_days": 102.48,
+      "p90_days": 260.52,
+      "mean_days": 100.0,
+      "slow_30d_pct": 43.5
+    },
+    {
+      "component": "Tooling",
+      "total_all": 56,
+      "closed_n": 52,
+      "open_n": 4,
+      "median_days": 9.39,
+      "p75_days": 314.61,
+      "p90_days": 838.77,
+      "mean_days": 280.21,
+      "slow_30d_pct": 42.3
+    },
+    {
+      "component": "Software",
+      "total_all": 45,
+      "closed_n": 43,
+      "open_n": 2,
+      "median_days": 9.96,
+      "p75_days": 186.39,
+      "p90_days": 510.07,
+      "mean_days": 147.14,
+      "slow_30d_pct": 44.2
+    },
+    {
+      "component": "Doc",
+      "total_all": 25,
+      "closed_n": 25,
+      "open_n": 0,
+      "median_days": 16.32,
+      "p75_days": 82.16,
+      "p90_days": 429.69,
+      "mean_days": 115.64,
+      "slow_30d_pct": 40.0
+    },
+    {
+      "component": "CI",
+      "total_all": 16,
+      "closed_n": 11,
+      "open_n": 5,
+      "median_days": 14.02,
+      "p75_days": 200.78,
+      "p90_days": 420.95,
+      "mean_days": 210.02,
+      "slow_30d_pct": 45.5
+    },
+    {
+      "component": "Other",
+      "total_all": 15,
+      "closed_n": 14,
+      "open_n": 1,
+      "median_days": 15.79,
+      "p75_days": 114.88,
+      "p90_days": 146.79,
+      "mean_days": 53.66,
+      "slow_30d_pct": 42.9
+    },
+    {
+      "component": "FPGA",
+      "total_all": 14,
+      "closed_n": 14,
+      "open_n": 0,
+      "median_days": 58.57,
+      "p75_days": 367.5,
+      "p90_days": 782.29,
+      "mean_days": 275.81,
+      "slow_30d_pct": 57.1
+    }
+  ],
+  "priority_stats": [
+    {
+      "priority": "P0",
+      "total_all": 23,
+      "closed_n": 23,
+      "median_days": 3.58,
+      "p75_days": 15.12,
+      "p90_days": 36.17,
+      "slow_30d_pct": 17.4
+    },
+    {
+      "priority": "P1",
+      "total_all": 125,
+      "closed_n": 124,
+      "median_days": 12.08,
+      "p75_days": 49.55,
+      "p90_days": 169.92,
+      "slow_30d_pct": 34.7
+    },
+    {
+      "priority": "P2",
+      "total_all": 86,
+      "closed_n": 84,
+      "median_days": 34.27,
+      "p75_days": 290.71,
+      "p90_days": 516.6,
+      "slow_30d_pct": 50.0
+    },
+    {
+      "priority": "P3",
+      "total_all": 24,
+      "closed_n": 20,
+      "median_days": 454.99,
+      "p75_days": 764.55,
+      "p90_days": 1379.56,
+      "slow_30d_pct": 80.0
+    },
+    {
+      "priority": "P4",
+      "total_all": 1,
+      "closed_n": 1,
+      "median_days": 324.77,
+      "p75_days": 324.77,
+      "p90_days": 324.77,
+      "slow_30d_pct": 100.0
+    },
+    {
+      "priority": "Unlabeled",
+      "total_all": 369,
+      "closed_n": 344,
+      "median_days": 6.37,
+      "p75_days": 37.92,
+      "p90_days": 231.56,
+      "slow_30d_pct": 27.3
+    }
+  ],
+  "ip_domain_stats": [
+    {
+      "ip_domain": "System / Unscoped",
+      "total_all": 435,
+      "closed_n": 416,
+      "median_days": 7.97,
+      "p90_days": 319.33,
+      "slow_30d_pct": 32.2
+    },
+    {
+      "ip_domain": "Crypto & Security",
+      "total_all": 80,
+      "closed_n": 78,
+      "median_days": 12.08,
+      "p90_days": 345.25,
+      "slow_30d_pct": 37.2
+    },
+    {
+      "ip_domain": "Peripherals & I/O",
+      "total_all": 55,
+      "closed_n": 49,
+      "median_days": 17.93,
+      "p90_days": 364.4,
+      "slow_30d_pct": 34.7
+    },
+    {
+      "ip_domain": "Core, Bus & Debug",
+      "total_all": 31,
+      "closed_n": 28,
+      "median_days": 5.95,
+      "p90_days": 304.51,
+      "slow_30d_pct": 28.6
+    },
+    {
+      "ip_domain": "Clock, Power & Top",
+      "total_all": 22,
+      "closed_n": 21,
+      "median_days": 30.92,
+      "p90_days": 112.32,
+      "slow_30d_pct": 52.4
+    },
+    {
+      "ip_domain": "Other IP",
+      "total_all": 5,
+      "closed_n": 4,
+      "median_days": 0.13,
+      "p90_days": 602.68,
+      "slow_30d_pct": 25.0
+    }
+  ],
+  "top_ips": [
+    {
+      "ip": "spi_device",
+      "domain": "Peripherals & I/O",
+      "total_all": 17,
+      "closed_n": 17,
+      "median_days": 15.07,
+      "slow_30d_pct": 41.2
+    },
+    {
+      "ip": "flash_ctrl",
+      "domain": "Crypto & Security",
+      "total_all": 16,
+      "closed_n": 16,
+      "median_days": 5.11,
+      "slow_30d_pct": 12.5
+    },
+    {
+      "ip": "rv_dm",
+      "domain": "Core, Bus & Debug",
+      "total_all": 15,
+      "closed_n": 13,
+      "median_days": 13.03,
+      "slow_30d_pct": 38.5
+    },
+    {
+      "ip": "otbn",
+      "domain": "Crypto & Security",
+      "total_all": 15,
+      "closed_n": 15,
+      "median_days": 29.11,
+      "slow_30d_pct": 46.7
+    },
+    {
+      "ip": "entropy_src",
+      "domain": "Crypto & Security",
+      "total_all": 12,
+      "closed_n": 12,
+      "median_days": 149.22,
+      "slow_30d_pct": 58.3
+    },
+    {
+      "ip": "aes",
+      "domain": "Crypto & Security",
+      "total_all": 11,
+      "closed_n": 11,
+      "median_days": 19.72,
+      "slow_30d_pct": 45.5
+    },
+    {
+      "ip": "tlul",
+      "domain": "Core, Bus & Debug",
+      "total_all": 8,
+      "closed_n": 8,
+      "median_days": 1.13,
+      "slow_30d_pct": 12.5
+    },
+    {
+      "ip": "clkmgr",
+      "domain": "Clock, Power & Top",
+      "total_all": 8,
+      "closed_n": 7,
+      "median_days": 30.92,
+      "slow_30d_pct": 57.1
+    },
+    {
+      "ip": "spi_host",
+      "domain": "Peripherals & I/O",
+      "total_all": 7,
+      "closed_n": 7,
+      "median_days": 19.36,
+      "slow_30d_pct": 28.6
+    },
+    {
+      "ip": "i2c",
+      "domain": "Peripherals & I/O",
+      "total_all": 7,
+      "closed_n": 7,
+      "median_days": 22.74,
+      "slow_30d_pct": 42.9
+    },
+    {
+      "ip": "csrng",
+      "domain": "Crypto & Security",
+      "total_all": 6,
+      "closed_n": 6,
+      "median_days": 120.11,
+      "slow_30d_pct": 50.0
+    },
+    {
+      "ip": "rv_core_ibex",
+      "domain": "Core, Bus & Debug",
+      "total_all": 6,
+      "closed_n": 5,
+      "median_days": 16.1,
+      "slow_30d_pct": 40.0
+    }
+  ],
+  "yearly_stats": [
+    {
+      "year": 2019,
+      "total_all": 31,
+      "closed_n": 31,
+      "median_days": 50.1,
+      "slow_30d_pct": 54.8
+    },
+    {
+      "year": 2020,
+      "total_all": 95,
+      "closed_n": 93,
+      "median_days": 9.95,
+      "slow_30d_pct": 31.2
+    },
+    {
+      "year": 2021,
+      "total_all": 183,
+      "closed_n": 182,
+      "median_days": 4.9,
+      "slow_30d_pct": 28.6
+    },
+    {
+      "year": 2022,
+      "total_all": 227,
+      "closed_n": 222,
+      "median_days": 10.01,
+      "slow_30d_pct": 29.3
+    },
+    {
+      "year": 2023,
+      "total_all": 41,
+      "closed_n": 37,
+      "median_days": 69.5,
+      "slow_30d_pct": 59.5
+    },
+    {
+      "year": 2024,
+      "total_all": 30,
+      "closed_n": 23,
+      "median_days": 57.06,
+      "slow_30d_pct": 52.2
+    },
+    {
+      "year": 2025,
+      "total_all": 6,
+      "closed_n": 4,
+      "median_days": 5.09,
+      "slow_30d_pct": 25.0
+    },
+    {
+      "year": 2026,
+      "total_all": 15,
+      "closed_n": 4,
+      "median_days": 21.07,
+      "slow_30d_pct": 50.0
+    }
+  ],
+  "stat_tests": {
+    "kruskal_components": {
+      "H": 12.585,
+      "p": 0.013492
+    },
+    "mannwhitney_dv_vs_rtl_only": {
+      "dv_n": 93,
+      "dv_median": 15.79,
+      "rtl_only_n": 255,
+      "rtl_only_median": 8.31,
+      "U": 14015.0,
+      "p": 0.009397
+    },
+    "mannwhitney_p01_vs_p23": {
+      "p01_n": 147,
+      "p01_median": 10.99,
+      "p23_n": 104,
+      "p23_median": 73.09,
+      "U": 4617.0,
+      "p": 0.0
+    },
+    "kruskal_priorities": {
+      "H": 39.924,
+      "p": 0.0
+    },
+    "shuffle_1000": {
+      "Component:DV": {
+        "n": 93,
+        "obs_rate_pct": 44.1,
+        "ci95_low_pct": 24.7,
+        "ci95_high_pct": 43.0,
+        "verdict": "Real"
+      },
+      "Component:RTL": {
+        "n": 261,
+        "obs_rate_pct": 26.1,
+        "ci95_low_pct": 29.1,
+        "ci95_high_pct": 37.5,
+        "verdict": "Real"
+      },
+      "Component:Tooling": {
+        "n": 68,
+        "obs_rate_pct": 47.1,
+        "ci95_low_pct": 23.5,
+        "ci95_high_pct": 44.1,
+        "verdict": "Real"
+      },
+      "Component:Software": {
+        "n": 47,
+        "obs_rate_pct": 42.6,
+        "ci95_low_pct": 21.3,
+        "ci95_high_pct": 46.8,
+        "verdict": "Possible chance"
+      },
+      "Priority:P0+P1": {
+        "n": 147,
+        "obs_rate_pct": 32.0,
+        "ci95_low_pct": 27.2,
+        "ci95_high_pct": 40.1,
+        "verdict": "Possible chance"
+      },
+      "Priority:P2+P3": {
+        "n": 104,
+        "obs_rate_pct": 55.8,
+        "ci95_low_pct": 25.0,
+        "ci95_high_pct": 41.3,
+        "verdict": "Real"
+      }
+    }
+  },
+  "ml_cv_strict_filing": {
+    "Logistic Regression": {
+      "roc_auc": 0.6009,
+      "pr_auc": 0.4009,
+      "top20_precision_pct": 45.0,
+      "top20_recall_pct": 27.0,
+      "top20_lift": 1.34
+    },
+    "Random Forest": {
+      "roc_auc": 0.5904,
+      "pr_auc": 0.378,
+      "top20_precision_pct": 37.5,
+      "top20_recall_pct": 22.5,
+      "top20_lift": 1.12
+    },
+    "Extra Trees": {
+      "roc_auc": 0.607,
+      "pr_auc": 0.3885,
+      "top20_precision_pct": 37.5,
+      "top20_recall_pct": 22.5,
+      "top20_lift": 1.12
+    },
+    "Gradient Boosting": {
+      "roc_auc": 0.5741,
+      "pr_auc": 0.3776,
+      "top20_precision_pct": 35.0,
+      "top20_recall_pct": 21.0,
+      "top20_lift": 1.04
+    }
+  },
+  "ml_cv_with_priority": {
+    "Logistic Regression": {
+      "roc_auc": 0.6363,
+      "pr_auc": 0.4611,
+      "top20_precision_pct": 47.5,
+      "top20_recall_pct": 28.5,
+      "top20_lift": 1.42
+    },
+    "Random Forest": {
+      "roc_auc": 0.6465,
+      "pr_auc": 0.4751,
+      "top20_precision_pct": 49.2,
+      "top20_recall_pct": 29.5,
+      "top20_lift": 1.47
+    },
+    "Extra Trees": {
+      "roc_auc": 0.6589,
+      "pr_auc": 0.4974,
+      "top20_precision_pct": 50.0,
+      "top20_recall_pct": 30.0,
+      "top20_lift": 1.49
+    },
+    "Gradient Boosting": {
+      "roc_auc": 0.6241,
+      "pr_auc": 0.4586,
+      "top20_precision_pct": 46.7,
+      "top20_recall_pct": 28.0,
+      "top20_lift": 1.39
+    }
+  },
+  "best_strict_by_auc": "Extra Trees",
+  "best_with_prio_by_auc": "Extra Trees",
+  "temporal_holdout": {
+    "train_n": 306,
+    "train_slow_pct": 32.0,
+    "test_n": 290,
+    "test_slow_pct": 35.2,
+    "results": {
+      "strict_filing": {
+        "Logistic Regression": {
+          "roc_auc": 0.5059,
+          "pr_auc": 0.3741,
+          "top20_precision_pct": 41.4,
+          "top20_recall_pct": 23.5,
+          "top20_lift": 1.18
+        },
+        "Random Forest": {
+          "roc_auc": 0.4848,
+          "pr_auc": 0.3503,
+          "top20_precision_pct": 31.0,
+          "top20_recall_pct": 17.6,
+          "top20_lift": 0.88
+        },
+        "Gradient Boosting": {
+          "roc_auc": 0.4853,
+          "pr_auc": 0.3553,
+          "top20_precision_pct": 36.2,
+          "top20_recall_pct": 20.6,
+          "top20_lift": 1.03
+        }
+      },
+      "with_priority": {
+        "Logistic Regression": {
+          "roc_auc": 0.5261,
+          "pr_auc": 0.3755,
+          "top20_precision_pct": 39.7,
+          "top20_recall_pct": 22.5,
+          "top20_lift": 1.13
+        },
+        "Random Forest": {
+          "roc_auc": 0.5395,
+          "pr_auc": 0.3762,
+          "top20_precision_pct": 32.8,
+          "top20_recall_pct": 18.6,
+          "top20_lift": 0.93
+        },
+        "Gradient Boosting": {
+          "roc_auc": 0.4862,
+          "pr_auc": 0.3366,
+          "top20_precision_pct": 31.0,
+          "top20_recall_pct": 17.6,
+          "top20_lift": 0.88
+        }
+      }
+    }
+  },
+  "tiers_with_priority": [
+    {
+      "tier": "High Risk (Top 20%)",
+      "n": 120,
+      "avg_score_pct": 65.4,
+      "actual_slow_pct": 50.0,
+      "slow_captured": 60,
+      "pct_of_all_slow": 30.0
+    },
+    {
+      "tier": "Medium Risk (Next 30%)",
+      "n": 178,
+      "avg_score_pct": 51.8,
+      "actual_slow_pct": 38.8,
+      "slow_captured": 69,
+      "pct_of_all_slow": 34.5
+    },
+    {
+      "tier": "Low Risk (Bottom 50%)",
+      "n": 298,
+      "avg_score_pct": 37.7,
+      "actual_slow_pct": 23.8,
+      "slow_captured": 71,
+      "pct_of_all_slow": 35.5
+    }
+  ],
+  "tiers_strict": [
+    {
+      "tier": "High Risk (Top 20%)",
+      "n": 120,
+      "avg_score_pct": 62.2,
+      "actual_slow_pct": 37.5,
+      "slow_captured": 45,
+      "pct_of_all_slow": 22.5
+    },
+    {
+      "tier": "Medium Risk (Next 30%)",
+      "n": 178,
+      "avg_score_pct": 53.2,
+      "actual_slow_pct": 43.8,
+      "slow_captured": 78,
+      "pct_of_all_slow": 39.0
+    },
+    {
+      "tier": "Low Risk (Bottom 50%)",
+      "n": 298,
+      "avg_score_pct": 39.2,
+      "actual_slow_pct": 25.8,
+      "slow_captured": 77,
+      "pct_of_all_slow": 38.5
+    }
+  ],
+  "stability_20seeds_rf_with_prio": {
+    "mean_auc": 0.6519,
+    "std_auc": 0.0339,
+    "min_auc": 0.5902,
+    "max_auc": 0.7085
+  },
+  "sensitivity_exclude_not_planned": {
+    "n": 589,
+    "slow_rate_pct": 32.77,
+    "rf_roc_auc": 0.643,
+    "rf_pr_auc": 0.4382
+  },
+  "top_rf_features": [
+    {
+      "feature": "num__title_len",
+      "importance": 0.0913
+    },
+    {
+      "feature": "num__body_len",
+      "importance": 0.0711
+    },
+    {
+      "feature": "cat__priority_Unlabeled",
+      "importance": 0.0604
+    },
+    {
+      "feature": "cat__priority_P3",
+      "importance": 0.0582
+    },
+    {
+      "feature": "cat__priority_P2",
+      "importance": 0.0431
+    },
+    {
+      "feature": "cat__comp_group_RTL",
+      "importance": 0.036
+    },
+    {
+      "feature": "num__is_rtl",
+      "importance": 0.0323
+    },
+    {
+      "feature": "num__created_quarter",
+      "importance": 0.0312
+    },
+    {
+      "feature": "num__body_has_code_block",
+      "importance": 0.0259
+    },
+    {
+      "feature": "num__created_dow",
+      "importance": 0.025
+    },
+    {
+      "feature": "txt__keymgr",
+      "importance": 0.023
+    },
+    {
+      "feature": "txt__flash_ctrl",
+      "importance": 0.0202
+    },
+    {
+      "feature": "txt__otp_ctrl",
+      "importance": 0.0184
+    },
+    {
+      "feature": "txt__error",
+      "importance": 0.0183
+    },
+    {
+      "feature": "txt__otbn",
+      "importance": 0.0178
+    }
+  ],
+  "lr_top_drivers": {
+    "increases_slow_risk": [
+      {
+        "feature": "cat__priority_P3",
+        "coef": 0.978
+      },
+      {
+        "feature": "txt__otbn dv",
+        "coef": 0.762
+      },
+      {
+        "feature": "txt__verilator",
+        "coef": 0.75
+      },
+      {
+        "feature": "txt__fix",
+        "coef": 0.709
+      },
+      {
+        "feature": "txt__incorrect",
+        "coef": 0.61
+      },
+      {
+        "feature": "txt__operation",
+        "coef": 0.591
+      },
+      {
+        "feature": "cat__ip_domain_Clock, Power & Top",
+        "coef": 0.579
+      },
+      {
+        "feature": "cat__priority_P2",
+        "coef": 0.471
+      }
+    ],
+    "decreases_slow_risk": [
+      {
+        "feature": "txt__flash_ctrl",
+        "coef": -0.897
+      },
+      {
+        "feature": "cat__priority_P0",
+        "coef": -0.832
+      },
+      {
+        "feature": "txt__otp_ctrl",
+        "coef": -0.812
+      },
+      {
+        "feature": "txt__missing",
+        "coef": -0.745
+      },
+      {
+        "feature": "txt__data",
+        "coef": -0.655
+      },
+      {
+        "feature": "txt__otp",
+        "coef": -0.595
+      },
+      {
+        "feature": "txt__value",
+        "coef": -0.571
+      },
+      {
+        "feature": "cat__priority_Unlabeled",
+        "coef": -0.553
+      }
+    ]
+  }
+}
