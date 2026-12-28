@@ -15,14 +15,6 @@ env/
 # Jupyter
 .ipynb_checkpoints/
 
-# Extracted dataset files (project 3 ships the original data/Wafer.zip instead)
-data/Wafer_TRAIN.txt
-data/Wafer_TEST.txt
-data/Wafer_TRAIN.arff
-data/Wafer_TEST.arff
-data/Wafer_TRAIN.ts
-data/Wafer_TEST.ts
-
 # OS / editor files
 .DS_Store
 Thumbs.db
