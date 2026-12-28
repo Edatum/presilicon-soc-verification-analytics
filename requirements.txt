@@ -1,11 +1,13 @@
 # Core analysis (analyze_verification.py, make_charts.py and presilicon_verification_analytics.ipynb)
-numpy
-pandas
-scipy
-scikit-learn
-matplotlib
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+scikit-learn==1.10.0
+matplotlib==3.11.2
 
 # Presentation build
-python-pptx
-jupyter
-ipython
+python-pptx==1.0.2
+jupyter==1.1.1
+ipython==9.19.1
+ipykernel==7.4.0
+nbconvert==7.18.0

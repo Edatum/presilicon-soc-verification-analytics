@@ -14,6 +14,15 @@ headers = {
     "User-Agent": "EdoAnalytics-Portfolio-Research"
 }
 
+IDENTITY_KEYS = {"user", "assignee", "assignees", "closed_by", "creator", "performed_via_github_app"}
+
+def strip_identity(obj):
+    if isinstance(obj, list):
+        return [strip_identity(x) for x in obj]
+    if isinstance(obj, dict):
+        return {k: strip_identity(v) for k, v in obj.items() if k not in IDENTITY_KEYS}
+    return obj
+
 def fetch_json(url):
     req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=30) as resp:
@@ -36,6 +45,7 @@ for prefix, tpl, pages in queries:
         url = tpl.format(p=p)
         try:
             data, rem = fetch_json(url)
+            data = strip_identity(data)
             with open(out_path, "w", encoding="utf-8") as f:
                 json.dump(data, f)
             non_pr = [x for x in data if "pull_request" not in x]
